@@ -1,12 +1,28 @@
-# Binaries for programs and plugins
-*.exe
-*.exe~
+# Local metadata and tooling
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Builds and optional web exports
+/bin/
+/static/
+/sg/sg
+/sg/sg.exe
+*.test
+
+# New local runs and configuration; selected historical evidence lives in results/
+/outputs/
+/logs/
+/sg/config.toml
+/sg/train_epc_log.tsv
+/sg/*trialplotdata.csv
+
+# Platform build artifacts
 *.dll
 *.so
 *.dylib
-
-# Test binary, build with `go test -c`
-*.test
-
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out

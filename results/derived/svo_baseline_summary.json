@@ -1,0 +1,33 @@
+{
+  "source_filename": "svo_test_baseline_trialplotdata.csv",
+  "source_sha256": "72ce6915022b8168e125eb953ba4f72b9ca5754e5a2979e5a2cb848031099c49",
+  "unit": "logged role/filler query",
+  "run_epoch_pairs": [
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "sentence_type_labels": 13,
+  "groups": {
+    "all": {
+      "queries": 117,
+      "correct": 95,
+      "errors": 22,
+      "correct_proportion": 0.811965811965812
+    },
+    "curq": {
+      "queries": 65,
+      "correct": 60,
+      "errors": 5,
+      "correct_proportion": 0.9230769230769231
+    },
+    "revq": {
+      "queries": 52,
+      "correct": 35,
+      "errors": 17,
+      "correct_proportion": 0.6730769230769231
+    }
+  },
+  "interpretation": "Recorded Err flags from an archived SVO baseline export; no new simulation. Queries within a sentence are not independent. Checkpoint provenance is unverified."
+}

@@ -2,15 +2,7 @@
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
-/*
-	Package sims are the neural network simulation models for the [CCN Textbook](https://github.com/compcogneuro/book).
-
-These models are implemented in the new *Go* (golang) version of
-[emergent](https://github.com/emer/emergent), with Python versions
-available as well (note: not yet!).
-
-This github repository contains the full source code and you can build
-and run the models by cloning the repository and building / running
-he individual projects as described in the emergent Wiki help page: [Wiki Install](https://github.com/emer/emergent/wiki/Install).
-*/
+// Package sims documents a PSYC450 final-project adaptation of the
+// Sentence Gestalt simulation for an SVO-to-SOV transfer question.
+// The runnable model is in sg; see ATTRIBUTION.md for upstream provenance.
 package sims

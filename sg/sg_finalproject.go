@@ -45,7 +45,7 @@ import (
 //go:embed trained.wts.gz sg_rules_svo.txt sg_tests_svo.txt sg_probes.txt
 var content embed.FS
 
-//go:embed *.png README.md
+//go:embed README.md
 var readme embed.FS
 
 func main() {

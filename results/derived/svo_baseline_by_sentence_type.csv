@@ -1,0 +1,14 @@
+sentence_type,queries,correct,errors,correct_proportion
+ActiveControl,9,8,1,0.8888888888888888
+ActiveSemantic,9,9,0,1.0
+ActiveSyntactic,9,9,0,1.0
+Ambiguity1,9,8,1,0.8888888888888888
+Ambiguity2,9,8,1,0.8888888888888888
+ConceptInstantiation,9,7,2,0.7777777777777778
+Conflict,9,8,1,0.8888888888888888
+OnlineUpdate,9,6,3,0.6666666666666666
+OnlineUpdateControl,9,7,2,0.7777777777777778
+PassiveSemantic,9,6,3,0.6666666666666666
+PassiveSyntactic,9,6,3,0.6666666666666666
+RoleElaboration1,9,8,1,0.8888888888888888
+RoleElaboration2,9,5,4,0.5555555555555556
