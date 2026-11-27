@@ -2,7 +2,7 @@
 
 ## SVO-to-SOV Transfer in a Sentence Gestalt Model
 
-**Selina Wai Yan Hui · PSYC450: Neural Network Models of Social and Cognitive Processes · USC · December 2025**
+**Selina Hui · PSYC450: Neural Network Models of Social and Cognitive Processes · USC · December 2025**
 
 A final-project adaptation of a Sentence Gestalt model exploring how prior subject–verb–object (SVO) learning affects adaptation to subject–object–verb (SOV) input. The two artificial-language conditions share vocabulary, allowing the project to examine learning under a change in word order.
 
